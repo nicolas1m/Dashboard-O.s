@@ -1,0 +1,21 @@
+{
+  "arquivo_dados": "dados/exemplo_os.xlsx",
+  "aba": "Dados tratados",
+  "clientes_por_cidade": {
+    "Cidade Alfa": 5800, "Cidade Beta": 2000, "Cidade Gama": 1500, "Cidade Delta": 1400,
+    "Cidade Épsilon": 600, "Cidade Zeta": 300, "Cidade Eta": 200
+  },
+  "tecnicos_por_cidade": {
+    "Técnico 01": ["Cidade Alfa"], "Técnico 02": ["Cidade Alfa"],
+    "Técnico 03": ["Cidade Beta", "Cidade Eta"], "Técnico 04": ["Cidade Gama", "Cidade Zeta"],
+    "Técnico 05": ["Cidade Beta", "Cidade Alfa", "Cidade Eta"], "Técnico 06": ["Cidade Alfa"],
+    "Técnico 07": ["Cidade Alfa"], "Técnico 08": ["Cidade Delta"],
+    "Técnico 09": ["Cidade Gama", "Cidade Delta", "Cidade Zeta"], "Técnico 10": ["Cidade Alfa"],
+    "Técnico 11": ["Cidade Alfa"], "Técnico 12": ["Cidade Épsilon"], "Técnico 13": ["Cidade Gama"]
+  },
+  "correcoes": {
+    "Cidade": {"Cidade Alpha": "Cidade Alfa"},
+    "Bairro": {}
+  },
+  "colunas_remover": ["Bairro", "Referência", "Contrato", "ID Atendimento", "Impresso"]
+}

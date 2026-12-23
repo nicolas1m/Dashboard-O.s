@@ -1,0 +1,17 @@
+# --- DADOS REAIS E CONFIGURAÇÃO PRIVADA: nunca versionar ---
+config.local.json
+dados/*
+!dados/exemplo_os.xlsx
+*.xlsx
+!dados/exemplo_os.xlsx
+*.xls
+*.csv
+.streamlit/secrets.toml
+.env
+
+# --- Python / sistema ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
