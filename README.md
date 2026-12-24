@@ -13,7 +13,7 @@
 
 ### O projeto
 
-Dashboard interativo, em tema escuro, que transforma a planilha mensal de ordens de serviço (O.S.) da equipe técnica de um provedor de internet em uma visão clara da operação: **quanto se atende, onde, quem atende e que tipo de serviço é feito**.
+Dashboard interativo, que transforma a planilha mensal de ordens de serviço (O.S.) da equipe técnica de um provedor de internet em uma visão clara da operação: **quanto se atende, onde, quem atende e que tipo de serviço é feito**.
 
 Foi construído a partir de um caso real e depois adaptado para ser publicado com segurança: dados reais e configuração privada ficam fora do Git, e o repositório traz uma base fictícia para demonstração.
 
